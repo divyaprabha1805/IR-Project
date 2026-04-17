@@ -1,0 +1,182 @@
+[
+  {
+    "id": "art_001",
+    "headline": "GANDHI BREAKS SALT LAW AT DANDI",
+    "content": "Mahatma Gandhi broke the British salt law today at Dandi by picking up a lump of natural salt from the muddy shore, launching the mass civil disobedience movement across India. Thousands rallied as the 24-day Dandi March concluded. The incident marks a pivotal moment in the Indian Independence Movement, challenging the British salt monopoly and inspiring millions.",
+    "date": "April 6, 1930",
+    "source": "The Bombay Chronicle",
+    "url": "https://en.wikipedia.org/wiki/Salt_March",
+    "keywords": "Gandhi salt march Dandi civil disobedience India independence British"
+  },
+  {
+    "id": "art_002",
+    "headline": "MEN WALK ON MOON FOR FIRST TIME IN HISTORY",
+    "content": "Astronauts Neil Armstrong and Edwin Aldrin became the first humans to walk on the moon, planting the American flag and leaving footprints on the lunar surface. Apollo 11 achieved historic success as 600 million people watched on television worldwide. Armstrong declared: 'That's one small step for man, one giant leap for mankind.'",
+    "date": "July 21, 1969",
+    "source": "The New York Times",
+    "url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "keywords": "moon landing astronaut Apollo NASA space Armstrong Aldrin lunar"
+  },
+  {
+    "id": "art_003",
+    "headline": "TITANIC SINKS: 1,500 FEARED DEAD AFTER ICEBERG COLLISION",
+    "content": "The magnificent RMS Titanic has sunk after colliding with an iceberg in the North Atlantic Ocean. Over 1,500 people are feared drowned as the 'unsinkable' luxury liner disappeared beneath the waves at 2:20 AM. The disaster prompted new maritime safety laws and the creation of the International Ice Patrol.",
+    "date": "April 16, 1912",
+    "source": "The New York Herald",
+    "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "keywords": "Titanic ship sinking iceberg ocean Atlantic maritime disaster"
+  },
+  {
+    "id": "art_004",
+    "headline": "WORLD WAR II ENDS: JAPAN SURRENDERS UNCONDITIONALLY",
+    "content": "Japan has surrendered unconditionally to Allied forces, bringing World War II to a close after six years of devastating conflict. The announcement came after atomic bombs were dropped on Hiroshima and Nagasaki. President Truman declared V-J Day as celebrations erupted across the United States and Allied nations.",
+    "date": "August 15, 1945",
+    "source": "The Washington Post",
+    "url": "https://en.wikipedia.org/wiki/Victory_over_Japan_Day",
+    "keywords": "World War II Japan surrender atomic bomb Hiroshima Allied victory"
+  },
+  {
+    "id": "art_005",
+    "headline": "BERLIN WALL FALLS: EAST GERMANY OPENS BORDERS",
+    "content": "The Berlin Wall, which divided East and West Germany for 28 years, has fallen as East Germany opened its borders to the West. Thousands of jubilant Germans tore down sections of the wall with hammers and pickaxes. The fall marks the effective end of the Cold War and the beginning of German reunification.",
+    "date": "November 10, 1989",
+    "source": "Der Spiegel",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "keywords": "Berlin Wall Germany East West Cold War reunification communism"
+  },
+  {
+    "id": "art_006",
+    "headline": "NELSON MANDELA FREED AFTER 27 YEARS IN PRISON",
+    "content": "Nelson Mandela walked free from Victor Verster Prison today after 27 years of imprisonment under South Africa's apartheid regime. Hundreds of thousands lined the streets to celebrate his release. Mandela pledged to continue the struggle against apartheid and called for peaceful negotiations, signaling the beginning of the end of white minority rule.",
+    "date": "February 11, 1990",
+    "source": "The Guardian",
+    "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "keywords": "Mandela apartheid South Africa prison freedom ANC liberation"
+  },
+  {
+    "id": "art_007",
+    "headline": "SEPTEMBER 11 ATTACKS: TERRORISTS STRIKE NEW YORK AND WASHINGTON",
+    "content": "Coordinated terrorist attacks by al-Qaeda destroyed the World Trade Center twin towers and damaged the Pentagon on September 11, 2001. Nearly 3,000 people were killed in the deadliest attack on American soil. The attacks triggered the War on Terror and fundamentally changed global security and international relations.",
+    "date": "September 11, 2001",
+    "source": "The New York Times",
+    "url": "https://en.wikipedia.org/wiki/September_11_attacks",
+    "keywords": "September 11 9/11 terrorism attack World Trade Center Pentagon al-Qaeda"
+  },
+  {
+    "id": "art_008",
+    "headline": "OBAMA ELECTED 44TH PRESIDENT OF THE UNITED STATES",
+    "content": "Barack Obama has been elected the 44th President of the United States, becoming the first African American to hold the office. Obama won a decisive victory over Republican John McCain with 365 electoral votes. His election was celebrated around the world as a historic milestone in American history and racial equality.",
+    "date": "November 5, 2008",
+    "source": "Chicago Tribune",
+    "url": "https://en.wikipedia.org/wiki/Barack_Obama",
+    "keywords": "Obama president United States election African American historic Democrat"
+  },
+  {
+    "id": "art_009",
+    "headline": "COVID-19 DECLARED GLOBAL PANDEMIC BY WHO",
+    "content": "The World Health Organization declared COVID-19 a global pandemic as the novel coronavirus spread to more than 114 countries. With over 118,000 confirmed cases and more than 4,200 deaths, governments began implementing unprecedented lockdowns and travel bans. The pandemic triggered the largest global economic disruption since the Great Depression.",
+    "date": "March 11, 2020",
+    "source": "The Lancet",
+    "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+    "keywords": "COVID-19 coronavirus pandemic WHO virus lockdown global health"
+  },
+  {
+    "id": "art_010",
+    "headline": "RUSSIA INVADES UKRAINE: LARGEST EUROPEAN WAR SINCE WWII",
+    "content": "Russia launched a full-scale military invasion of Ukraine, marking the largest military conflict in Europe since World War II. Russian forces attacked from multiple directions as Ukrainian President Zelensky urged citizens to defend their country. The invasion sparked a global outcry and led to sweeping economic sanctions against Russia.",
+    "date": "February 24, 2022",
+    "source": "The Times",
+    "url": "https://en.wikipedia.org/wiki/2022_Russian_invasion_of_Ukraine",
+    "keywords": "Russia Ukraine invasion war Zelensky NATO sanctions conflict"
+  },
+  {
+    "id": "art_011",
+    "headline": "IRANIAN REVOLUTION OUSTS SHAH; KHOMEINI RETURNS",
+    "content": "Shah Mohammad Reza Pahlavi has fled Iran as the Islamic Revolution reached its climax. Ayatollah Khomeini returned from exile in France to take power, declaring Iran an Islamic Republic. The revolution ended 2,500 years of Persian monarchy and fundamentally transformed Middle Eastern geopolitics.",
+    "date": "February 1, 1979",
+    "source": "The Times of London",
+    "url": "https://en.wikipedia.org/wiki/Iranian_Revolution",
+    "keywords": "Iran revolution Shah Khomeini Islam Republic Pahlavi Tehran"
+  },
+  {
+    "id": "art_012",
+    "headline": "IRAQ WAR BEGINS: US-LED COALITION ATTACKS BAGHDAD",
+    "content": "United States and coalition forces launched military operations against Iraq, beginning the Iraq War with airstrikes against Baghdad. President Bush declared the start of Operation Iraqi Freedom to disarm Iraq of weapons of mass destruction. The invasion triggered a prolonged conflict that reshaped the Middle East.",
+    "date": "March 20, 2003",
+    "source": "The Guardian",
+    "url": "https://en.wikipedia.org/wiki/2003_invasion_of_Iraq",
+    "keywords": "Iraq war Baghdad US invasion coalition Bush military operation weapons"
+  },
+  {
+    "id": "art_013",
+    "headline": "HIROSHIMA ATOMIC BOMB DROPS: JAPAN FACES TOTAL DESTRUCTION",
+    "content": "An atomic bomb was dropped on the Japanese city of Hiroshima by the United States B-29 bomber Enola Gay. The bomb destroyed the city and killed between 70,000 and 80,000 people instantly. The bombing marked the first use of a nuclear weapon in warfare and accelerated Japan's surrender to Allied forces.",
+    "date": "August 6, 1945",
+    "source": "The New York Times",
+    "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    "keywords": "Hiroshima atomic bomb nuclear Japan World War II Enola Gay explosion"
+  },
+  {
+    "id": "art_014",
+    "headline": "MARTIN LUTHER KING JR. ASSASSINATED IN MEMPHIS",
+    "content": "Civil rights leader Dr. Martin Luther King Jr. was shot and killed while standing on the balcony of the Lorraine Motel in Memphis, Tennessee. King had traveled to Memphis to support striking Black sanitation workers. His assassination sparked riots across the United States and prompted an outpouring of international grief.",
+    "date": "April 4, 1968",
+    "source": "The Washington Post",
+    "url": "https://en.wikipedia.org/wiki/Assassination_of_Martin_Luther_King_Jr.",
+    "keywords": "Martin Luther King assassination civil rights Memphis shooting protest"
+  },
+  {
+    "id": "art_015",
+    "headline": "CHERNOBYL NUCLEAR DISASTER: MASSIVE EXPLOSION AT SOVIET PLANT",
+    "content": "A catastrophic explosion and fire at the Chernobyl Nuclear Power Plant in Soviet Ukraine released large quantities of radioactive particles into the atmosphere. The disaster forced the evacuation of 350,000 people and contaminated vast areas of Ukraine, Belarus, and Russia. It remains the worst nuclear disaster in history.",
+    "date": "April 26, 1986",
+    "source": "Pravda",
+    "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "keywords": "Chernobyl nuclear explosion disaster Soviet Ukraine radiation evacuation"
+  },
+  {
+    "id": "art_016",
+    "headline": "INDIA GAINS INDEPENDENCE FROM BRITISH RULE",
+    "content": "India gained its independence from British rule at midnight on August 15, 1947, ending almost 200 years of colonial dominion. Prime Minister Jawaharlal Nehru delivered his famous 'Tryst with Destiny' speech to the new nation. The independence was accompanied by the partition of British India into the Dominions of India and Pakistan.",
+    "date": "August 15, 1947",
+    "source": "The Hindu",
+    "url": "https://en.wikipedia.org/wiki/Indian_independence_movement",
+    "keywords": "India independence partition Nehru British colonial Pakistan 1947"
+  },
+  {
+    "id": "art_017",
+    "headline": "COLD WAR ENDS: SOVIET UNION FORMALLY DISSOLVES",
+    "content": "The Soviet Union formally ceased to exist as Mikhail Gorbachev resigned as its last president and the Soviet flag was lowered over the Kremlin for the last time. Fifteen independent republics emerged from the dissolution. The end of the Cold War marked a transformative moment in world history, bringing an end to the nuclear standoff between East and West.",
+    "date": "December 26, 1991",
+    "source": "Izvestia",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+    "keywords": "Soviet Union dissolution Cold War Gorbachev Russia communism end"
+  },
+  {
+    "id": "art_018",
+    "headline": "PRINCESS DIANA KILLED IN PARIS CAR CRASH",
+    "content": "Diana, Princess of Wales, died in the early hours of Sunday morning following a high-speed car crash in the Pont de l'Alma tunnel in Paris. Her companion Dodi Fayed also died in the crash as their car was pursued by photographers. The death of the Princess triggered an unprecedented global outpouring of grief.",
+    "date": "August 31, 1997",
+    "source": "The Daily Telegraph",
+    "url": "https://en.wikipedia.org/wiki/Death_of_Diana,_Princess_of_Wales",
+    "keywords": "Princess Diana death crash Paris car accident royal mourning"
+  },
+  {
+    "id": "art_019",
+    "headline": "WRIGHT BROTHERS ACHIEVE FIRST POWERED FLIGHT",
+    "content": "Orville and Wilbur Wright achieved the world's first successful powered airplane flight at Kitty Hawk, North Carolina. The first flight lasted 12 seconds and covered 120 feet. The achievement revolutionized transportation and opened a new era of human flight, fulfilling mankind's ancient dream of flight.",
+    "date": "December 17, 1903",
+    "source": "The Dayton Journal",
+    "url": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "keywords": "Wright brothers airplane flight Kitty Hawk aviation first powered aircraft"
+  },
+  {
+    "id": "art_020",
+    "headline": "GOOGLE FOUNDED: TWO STANFORD STUDENTS LAUNCH SEARCH ENGINE",
+    "content": "Stanford University graduate students Larry Page and Sergey Brin incorporated Google Inc., a company built around a unique search algorithm called PageRank. The company began operations in a Menlo Park garage. Google would go on to become the most-visited website in the world and transform how humans access information.",
+    "date": "September 4, 1998",
+    "source": "San Jose Mercury News",
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "keywords": "Google founded internet search engine Larry Page Sergey Brin Stanford technology"
+  }
+]
